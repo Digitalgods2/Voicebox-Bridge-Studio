@@ -6,6 +6,10 @@ on:
     branches:
       - main
 
+# Least privilege: checkout only. Jobs do not write to the repo, packages, or PRs.
+permissions:
+  contents: read
+
 jobs:
   frontend-quality:
     runs-on: ubuntu-latest
